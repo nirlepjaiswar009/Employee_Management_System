@@ -1,10 +1,9 @@
-import React from 'react'
 import Login from './component/Auth/Login'
-Login
+import EmployeeDashboard from './component/Dashbord/EmployeeDashboard'
 const App = () => {
   return (
     <>
-    <Login />
+    <EmployeeDashboard/>
     </>
   )
 }

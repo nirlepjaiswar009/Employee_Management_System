@@ -12,8 +12,8 @@ const Login = () => {
         SetPassword('')
     }
   return ( 
-    <div className=' flex items-center justify-center h-screen w-full'>
-      <div className='border-2 border-emerald-600 p-20 rounded-xl'>
+    <div className=' flex items-center justify-center min-h-screen w-full px-4'>
+      <div className='border-2 border-emerald-600 p-6 sm:p-10 md:p-20 w-full max-w-md rounded-xl'>
       <form className='flex flex-col justify-center items-center' onSubmit={(e)=>{submit(e)}}>
         <input required value={email} onChange={(e)=>{SetEmail(e.target.value)}} type="email" className='text-black outline-none bg-transparent border-2 border-emerald-600 rounded-full px-5 py-4 text-xl placeholder:text-gray-400' placeholder='enter you email id'/>
         <input required value={password} type="password" onChange={(e)=>{SetPassword(e.target.value)}} className='text-black  mt-3 outline-none bg-transparent border-2 border-emerald-600 rounded-full px-5 py-4 text-xl placeholder:text-gray-400 ' placeholder='enter password' />
